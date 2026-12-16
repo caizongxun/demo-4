@@ -1,59 +1,58 @@
-/* VELMARA — Quiet Luxury Fashion Design Token Spine
- * Themes: cashmere (default warm ivory), nocturne (evening dark), sage (atelier celadon)
- * 90/10 color discipline: calm textile neutrals + single restrained heritage accent.
+/* VELMARA — Couture Exhibition Design Token Spine
+ * Themes: parchment (default travertine light), velvet (runway dark), mist (cool alabaster)
  */
 :root,
-[data-theme="cashmere"] {
-  --bg: #f7f4ee;
-  --bg-alt: #efeae0;
-  --surface: #ffffff;
-  --surface-soft: #fbf9f5;
-  --fg: #1b1815;
-  --fg-muted: #5e564d;
-  --fg-subtle: #8c8276;
-  --border: rgba(27, 24, 21, 0.11);
-  --border-strong: rgba(27, 24, 21, 0.24);
-  --accent: #7c4a32;
-  --accent-hover: #643925;
-  --accent-fg: #fdfbf8;
-  --accent-soft: rgba(124, 74, 50, 0.09);
-  --dock-bg: rgba(255, 255, 255, 0.88);
+[data-theme="parchment"] {
+  --bg: #f5f1ea;
+  --bg-alt: #ece6dc;
+  --surface: #fcfaf6;
+  --surface-elev: #ffffff;
+  --fg: #181512;
+  --fg-muted: #5d544a;
+  --fg-subtle: #8c8175;
+  --border: rgba(24, 21, 18, 0.12);
+  --border-strong: rgba(24, 21, 18, 0.26);
+  --accent: #6e442c;
+  --accent-hover: #56331f;
+  --accent-fg: #fcfaf6;
+  --accent-soft: rgba(110, 68, 44, 0.09);
+  --curtain-bg: #181512;
   --color-scheme: light;
 }
 
-[data-theme="nocturne"] {
-  --bg: #11100f;
-  --bg-alt: #181614;
-  --surface: #1d1b18;
-  --surface-soft: #24211e;
-  --fg: #f3eee6;
-  --fg-muted: #a69d92;
-  --fg-subtle: #787066;
-  --border: rgba(243, 238, 230, 0.11);
-  --border-strong: rgba(243, 238, 230, 0.25);
-  --accent: #d4be9b;
-  --accent-hover: #e2cfa9;
-  --accent-fg: #11100f;
-  --accent-soft: rgba(212, 190, 155, 0.13);
-  --dock-bg: rgba(29, 27, 24, 0.90);
+[data-theme="velvet"] {
+  --bg: #0d0c0b;
+  --bg-alt: #151311;
+  --surface: #1b1815;
+  --surface-elev: #231f1b;
+  --fg: #f3ede3;
+  --fg-muted: #a69c8f;
+  --fg-subtle: #786f64;
+  --border: rgba(243, 237, 227, 0.11);
+  --border-strong: rgba(243, 237, 227, 0.25);
+  --accent: #d6bc92;
+  --accent-hover: #e5cea8;
+  --accent-fg: #0d0c0b;
+  --accent-soft: rgba(214, 188, 146, 0.13);
+  --curtain-bg: #080706;
   --color-scheme: dark;
 }
 
-[data-theme="sage"] {
-  --bg: #eff2ee;
-  --bg-alt: #e4e9e2;
-  --surface: #fafbf9;
-  --surface-soft: #f4f6f3;
-  --fg: #161d19;
-  --fg-muted: #4f5c54;
-  --fg-subtle: #77857c;
-  --border: rgba(22, 29, 25, 0.11);
-  --border-strong: rgba(22, 29, 25, 0.24);
-  --accent: #2d4a3e;
-  --accent-hover: #21382f;
+[data-theme="mist"] {
+  --bg: #eef0ee;
+  --bg-alt: #e3e7e3;
+  --surface: #f8faf8;
+  --surface-elev: #ffffff;
+  --fg: #141b17;
+  --fg-muted: #4d5a52;
+  --fg-subtle: #76847b;
+  --border: rgba(20, 27, 23, 0.12);
+  --border-strong: rgba(20, 27, 23, 0.25);
+  --accent: #264237;
+  --accent-hover: #1b3128;
   --accent-fg: #f8faf8;
-  --accent-soft: rgba(45, 74, 62, 0.10);
-  --dock-bg: rgba(250, 251, 249, 0.90);
+  --accent-soft: rgba(38, 66, 55, 0.10);
+  --curtain-bg: #141b17;
   --color-scheme: light;
 }
 
@@ -62,7 +61,8 @@
   --font-sans: 'Helvetica Neue', 'Gill Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
   --font-mono: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
-  --t-theme: 0.38s var(--ease-silk);
-  --t-ui: 0.26s var(--ease-silk);
+  --ease-couture: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-curtain: cubic-bezier(0.76, 0, 0.24, 1);
+  --t-theme: 0.38s var(--ease-couture);
+  --t-ui: 0.26s var(--ease-couture);
 }
