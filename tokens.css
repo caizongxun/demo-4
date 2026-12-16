@@ -1,0 +1,68 @@
+/* VELMARA — Quiet Luxury Fashion Design Token Spine
+ * Themes: cashmere (default warm ivory), nocturne (evening dark), sage (atelier celadon)
+ * 90/10 color discipline: calm textile neutrals + single restrained heritage accent.
+ */
+:root,
+[data-theme="cashmere"] {
+  --bg: #f7f4ee;
+  --bg-alt: #efeae0;
+  --surface: #ffffff;
+  --surface-soft: #fbf9f5;
+  --fg: #1b1815;
+  --fg-muted: #5e564d;
+  --fg-subtle: #8c8276;
+  --border: rgba(27, 24, 21, 0.11);
+  --border-strong: rgba(27, 24, 21, 0.24);
+  --accent: #7c4a32;
+  --accent-hover: #643925;
+  --accent-fg: #fdfbf8;
+  --accent-soft: rgba(124, 74, 50, 0.09);
+  --dock-bg: rgba(255, 255, 255, 0.88);
+  --color-scheme: light;
+}
+
+[data-theme="nocturne"] {
+  --bg: #11100f;
+  --bg-alt: #181614;
+  --surface: #1d1b18;
+  --surface-soft: #24211e;
+  --fg: #f3eee6;
+  --fg-muted: #a69d92;
+  --fg-subtle: #787066;
+  --border: rgba(243, 238, 230, 0.11);
+  --border-strong: rgba(243, 238, 230, 0.25);
+  --accent: #d4be9b;
+  --accent-hover: #e2cfa9;
+  --accent-fg: #11100f;
+  --accent-soft: rgba(212, 190, 155, 0.13);
+  --dock-bg: rgba(29, 27, 24, 0.90);
+  --color-scheme: dark;
+}
+
+[data-theme="sage"] {
+  --bg: #eff2ee;
+  --bg-alt: #e4e9e2;
+  --surface: #fafbf9;
+  --surface-soft: #f4f6f3;
+  --fg: #161d19;
+  --fg-muted: #4f5c54;
+  --fg-subtle: #77857c;
+  --border: rgba(22, 29, 25, 0.11);
+  --border-strong: rgba(22, 29, 25, 0.24);
+  --accent: #2d4a3e;
+  --accent-hover: #21382f;
+  --accent-fg: #f8faf8;
+  --accent-soft: rgba(45, 74, 62, 0.10);
+  --dock-bg: rgba(250, 251, 249, 0.90);
+  --color-scheme: light;
+}
+
+:root {
+  --font-serif: 'Didot', 'Bodoni MT', 'Baskerville', 'Palatino Linotype', Georgia, serif;
+  --font-sans: 'Helvetica Neue', 'Gill Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-theme: 0.38s var(--ease-silk);
+  --t-ui: 0.26s var(--ease-silk);
+}
